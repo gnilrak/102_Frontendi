@@ -1,18 +1,94 @@
-h1{
-    color: rgb(0, 0, 0);
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
-h2{
-    color: cadetblue;
+ 
+h1 {
+    color: #121212;
+    text-align: center;
 }
-h3{
-    color:black
+ 
+header {
+    background-color: #2f3640;
+    padding: 16px 8px;
 }
-#economy{
-    background-color: dimgray;
+ 
+nav {
+    display: flex;
+    justify-content: center;
 }
-#sports{
-    background-color: dimgray;
+ 
+a {
+    text-decoration: none;
+    color: #121212;
+    font-weight: bold;
 }
-body{
-    background-color: antiquewhite;
+ 
+h2 {
+    color: #121212;
+    text-align: center;
+}
+ 
+#politics {
+    background-color: #3285a3;
+    
+}
+ 
+#sports {
+  background-color: #3285a3;
+    margin-top: 40px;
+}
+
+#history {
+    background-color: #3285a3;
+    
+}
+
+ #random {
+    background-color: #3285a3;
+    
+}
+ 
+section {
+ 
+    margin-top: 10px;
+}
+ 
+img {
+    width: 350px;
+    height: 200px;
+}
+ 
+p {
+    font-size: 15px;
+}
+ 
+.articles {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+ 
+.articles article {
+    width: 30%;
+}
+ 
+footer {
+ 
+    text-align: center;
+    padding: 10px 0;
+}
+ 
+.articles article a {
+    display: inline-block;
+    background-color: lightseagreen;
+    padding: 5px;
+    border-radius: 5px ;
+}
+ 
+.articles article a:hover {
+    text-decoration: underline;
+    background-color: darkseagreen;
 }
